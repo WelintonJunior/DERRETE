@@ -77,7 +77,7 @@ function App() {
         </section>
 
         <section className="flavors section-pad">
-          <div className="flavors-top"><div><span className="section-kicker">Dois jeitos de começar</span><h2>Escolha seu<br /><em>aroma.</em></h2></div><p>O toque defumado é a assinatura que conecta cada ingrediente ao calor da chama.</p></div>
+          <div className="flavors-top"><div><span className="section-kicker">Dois jeitos de começar</span><h2>Escolha seu<br /><em>sabor.</em></h2></div><p>O toque defumado é a assinatura que conecta cada ingrediente ao calor da chama.</p></div>
           <div className="flavor-grid"><article className="flavor-card herbs"><div className="flavor-icon"><Leaf size={27} /></div><span className="flavor-num">01</span><h3>Ervas<br />Finas</h3><p>Notas verdes, delicadas e perfumadas para acompanhar pães artesanais, queijos frescos e conversas longas.</p><div className="flavor-foot"><span>perfil suave</span><span>✦</span></div></article><article className="flavor-card chimichurri"><div className="flavor-icon"><Flame size={27} /></div><span className="flavor-num">02</span><h3>Chimichurri<br /><em>defumado</em></h3><p>Ervas marcantes e uma camada defumada para quem gosta de sabor com presença e personalidade.</p><div className="flavor-foot"><span>perfil intenso</span><span>✦</span></div></article></div>
         </section>
 
