@@ -88,7 +88,7 @@ function App() {
 
         <section className="thanks section-pad" id="agradecimentos">
           <div className="thanks-top"><span className="section-kicker">Com carinho, a nossa turma</span><span className="number">04</span></div>
-          <div className="thanks-content"><h2>Agradecimentos<br /><em>especiais.</em></h2><div className="thanks-copy"><p>Este projeto foi construído com curiosidade, dedicação e muitas trocas. Agradecemos especialmente aos professores que nos inspiraram a transformar uma ideia em algo que pode chegar à mesa.</p><div className="signature"><span>com afeto,</span><strong>Angel, Bianca, Mariana<br />& Yasmin</strong><small>6º semestre · Gestão Empresarial</small></div></div></div>
+          <div className="thanks-content"><h2>Agradecimentos<br /><em>especiais.</em></h2><div className="thanks-copy"><p>Este projeto foi construído com curiosidade, dedicação e muitas trocas. Agradecemos especialmente aos professores que nos inspiraram a transformar uma ideia em algo que pode chegar à mesa.</p><div className="signature"><span>com afeto,</span><strong>Angel, Bianca, Mariana, Maria Alice, Janaína, Maria Júlia F.<br />& Yasmin</strong><small>6º semestre · Gestão Empresarial</small></div></div></div>
           <div className="thanks-footer"><span>DERRETÊ</span><span>manteiga que derrete para compartilhar</span><span>2026 ✦</span></div>
         </section>
 
